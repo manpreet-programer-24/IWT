@@ -1,0 +1,93 @@
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Pseudo-classes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 25px;
+            background-color: #f1f8e9;
+        }
+
+        /* Link pseudo-classes (LoVe HAte order) */
+        a:link    { color: #0d47a1; }
+        a:visited { color: #6a1b9a; }
+        a:hover   { color: white; background-color: #0d47a1; }
+        a:active  { color: red; }
+
+        /* Structural pseudo-classes */
+        li:first-child { font-weight: bold; color: #1b5e20; }
+        li:last-child  { color: #b71c1c; }
+        li:nth-child(odd) { background-color: #dcedc8; }
+
+        table { border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #558b2f; padding: 8px 20px; }
+        tr:nth-child(even) { background-color: #c5e1a5; }
+        tr:hover td { background-color: #fff59d; }
+
+        /* Form pseudo-classes */
+        input { padding: 6px; margin: 4px 0; border: 2px solid gray; }
+
+
+
+        input:focus    { border-color: #1976d2; background-color: #e3f2fd; outline: none; }
+        input:required { border-left: 5px solid crimson; }
+        input:disabled { background-color: #cfd8dc; }
+        input:checked + label { color: green; font-weight: bold; }
+
+        button { padding: 8px 20px; background-color: #2e7d32; color: white; border: none; }
+        button:hover { background-color: #1b5e20; }
+
+        /* Negation pseudo-class */
+        p:not(.note) { color: #333; }
+        .note { color: #e65100; }
+    </style>
+</head>
+<body>
+
+    <h1>Pseudo-classes Demo</h1>
+
+    <h3>Links</h3>
+    <p>
+        <a href="https://www.w3schools.com/css/">CSS Tutorial</a> |
+        <a href="https://www.github.com">GitHub</a>
+    </p>
+
+    <h3>Subjects (:first-child, :last-child, :nth-child)</h3>
+    <ul>
+        <li>Programming in C</li>
+        <li>Introduction to Web Technologies</li>
+        <li>Mathematics</li>
+        <li>Computer Fundamentals</li>
+        <li>Communication Skills</li>
+    </ul>
+
+    <h3>Table (:nth-child, :hover)</h3>
+    <table>
+        <tr><th>Subject</th><th>Marks</th></tr>
+        <tr><td>Web Technologies</td><td>92</td></tr>
+        <tr><td>Programming in C</td><td>88</td></tr>
+        <tr><td>Mathematics</td><td>85</td></tr>
+        <tr><td>Fundamentals</td><td>90</td></tr>
+    </table>
+
+    <h3>Form (:focus, :required, :disabled, :checked)</h3>
+    <form>
+
+
+
+        <input type="text" placeholder="Student name" required><br>
+        <input type="email" placeholder="Email address" required><br>
+        <input type="text" value="Roll number (locked)" disabled><br>
+        <input type="checkbox" id="agree" checked>
+        <label for="agree">I agree to the terms</label><br><br>
+        <button type="button">Submit</button>
+    </form>
+
+    <p>This paragraph is selected with :not(.note).</p>
+    <p class="note">This paragraph has the class note.</p>
+
+</body>
+</html>
