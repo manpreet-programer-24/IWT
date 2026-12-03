@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag makes the page responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Campus News</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;              /* relative unit */
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 3vh 2vw;             /* viewport units */
+        }
+        header h1 { font-size: 2.2rem; }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2em;
+            background-color: #1565c0;
+            padding: 0.8em;
+
+
+
+        }
+        nav a { color: white; text-decoration: none; }
+
+        .wrapper {
+            display: flex;
+            gap: 1.5%;
+            width: 92%;
+            max-width: 1200px;
+            margin: 20px auto;
+        }
+
+        main { flex: 3; }
+        aside { flex: 1; background-color: white; padding: 1em; border-radius: 6px; }
+
+        .featured {
+            height: 30vh;
+            background: linear-gradient(120deg, #1976d2, #0d47a1);
+            color: white;
+            display: flex;
+            align-items: flex-end;
+            padding: 1em;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1em;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 1em;
+            border-radius: 6px;
+            border-top: 4px solid #1976d2;
+        }
+        .news-card h3 { margin-bottom: 0.5em; font-size: 1.1rem; }
+        .news-card p { font-size: 0.9rem; color: #555; }
+
+        aside h3 { margin-bottom: 0.6em; }
+        aside li { margin-left: 1.2em; margin-bottom: 0.5em; }
+
+
+
+
+        footer {
+            text-align: center;
+            background-color: #212121;
+            color: white;
+            padding: 1em;
+        }
+
+        /* Tablet: up to 992px */
+        @media (max-width: 992px) {
+            .news-grid { grid-template-columns: repeat(2, 1fr); }
+            header h1 { font-size: 1.8rem; }
+        }
+
+        /* Mobile: up to 600px */
+        @media (max-width: 600px) {
+            .wrapper { flex-direction: column; }
+            .news-grid { grid-template-columns: 1fr; }
+            nav { flex-wrap: wrap; gap: 1em; }
+            header h1 { font-size: 1.4rem; }
+            .featured { height: 22vh; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Daily Campus News</h1>
+        <p>Your source for everything happening on campus</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Academics</a>
+        <a href="#">Sports</a>
+        <a href="#">Events</a>
+    </nav>
+
+    <div class="wrapper">
+        <main>
+            <div class="featured">
+                <h2>University wins state level coding championship</h2>
+            </div>
+
+
+
+
+            <div class="news-grid">
+                <article class="news-card">
+                    <h3>New Computer Lab Opens</h3>
+                    <p>The department inaugurated a modern lab with 100 systems.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Annual Fest Dates Announced</h3>
+                    <p>Students can register for events from next Monday.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Placement Drive Begins</h3>
+                    <p>More than 40 companies will visit the campus this month.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Cricket Team Reaches Finals</h3>
+                    <p>The university team won the semi-final by 6 wickets.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Library Timings Extended</h3>
+                    <p>The library will remain open till 10 PM during exams.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Workshop on Web Technologies</h3>
+                    <p>A two day workshop on HTML, CSS and Bootstrap is scheduled.</p>
+                </article>
+            </div>
+        </main>
+        <aside>
+            <h3>Trending</h3>
+            <ul>
+                <li>Exam date sheet released</li>
+                <li>Hostel admissions open</li>
+                <li>Scholarship results declared</li>
+                <li>Guest lecture on AI</li>
+            </ul>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2026 Daily Campus News</p>
+    </footer>
+ </body>
+</html>
