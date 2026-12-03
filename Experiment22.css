@@ -1,0 +1,38 @@
+style.css:
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+header {
+    background-color: #00695c;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+nav {
+    background-color: #004d40;
+    text-align: center;
+    padding: 12px;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+
+
+
+}
+h2 { color: #00695c; }
+footer {
+    background-color: #212121;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
