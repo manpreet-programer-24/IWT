@@ -1,0 +1,40 @@
+/* Custom CSS on top of Bootstrap */
+:root {
+    --main-color: #1a237e;
+    --accent-color: #ffb300;
+}
+
+html { scroll-behavior: smooth; }
+
+.navbar { background-color: var(--main-color); }
+
+.hero {
+    padding: 110px 0;
+    background: linear-gradient(135deg, #1a237e, #3949ab 60%, #5c6bc0);
+}
+
+.section-title {
+    color: var(--main-color);
+    font-weight: 700;
+}
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    margin: 8px auto 0;
+
+    background-color: var(--accent-color);
+}
+
+.card { transition: transform 0.3s, box-shadow 0.3s; }
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+footer { background-color: #121212; }
+
+@media (max-width: 576px) {
+    .hero { padding: 60px 0; }
+}
