@@ -1,0 +1,105 @@
+<html>
+<!-- ERROR 1: <!DOCTYPE html> and lang attribute are missing -->
+<head>
+    <meta charset="UTF-8">
+    <title>ABC College</title>
+    <style> 
+body { margin: 0 font-family: Arial, sans-serif; }          /* ERROR 2: missing semicolon after margin */
+
+.header { colour: white; background-color: #0d47a1;         /* ERROR 3: "colour" is not a CSS property */
+                  padding: 20px; text-align: center }
+
+        .menu { background-color: #1565c0; padding: 10px; }
+        .menu li { display: inline-block; padding: 8px 15px; }
+        .menu a { color: white; text-decoration: none; }
+
+        .wrapper { width: 800px; margin: 0 auto;                    /* ERROR 4: closing brace missing */
+
+        .card { width: 30%; float: left; margin: 1%;                /* ERROR 5: floats not cleared, footer overlaps */
+                border: 1px solid gray; padding: 10px; }
+
+        .footer { background-color: #212121; color: white; padding: 15px; text-align: center; }
+    </style>
+
+
+
+</head>
+<body>
+
+    <div class="header">
+        <center><h1>ABC College</h1></center>                       <!-- ERROR 6: <center> is obsolete -->
+        <img src="logo.pnj" width="60">                             <!-- ERROR 7: wrong file name and no alt text -->
+    </div>
+
+    <li><a href="index.html">Home</a></li>                          <!-- ERROR 8: <li> used without <ul> -->
+    <ul class="menu">
+        <li><a href="abuot.html">About</a></li>                     <!-- ERROR 9: broken link (typo in file name) -->
+        <li><a href="courses.html">Courses</a></li>
+    </ul>
+
+    <div class="wrapper">
+        <p>Welcome to ABC College.
+            <div class="card"><h3>CSE</h3>Computer Science</div>    <!-- ERROR 10: <div> inside <p>, <p> not closed -->
+            <div class="card"><h3>IT</h3>Information Technology</div>
+            <div class="card"><h3>ECE</h3>Electronics</div>
+
+    <div class="footer">&copy; 2026 ABC College</div>
+</body>
+</html>
+Program (corrected webpage): index.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; }
+
+        .header { color: white; background-color: #0d47a1;
+                  padding: 20px; text-align: center; }
+        .header h1 { margin: 0 0 10px 0; }
+
+
+
+
+        .menu { background-color: #1565c0; padding: 10px; margin: 0; list-style: none; text-align: center; }
+        .menu li { display: inline-block; padding: 8px 15px; }
+        .menu a { color: white; text-decoration: none; }
+
+        .wrapper { width: 800px; max-width: 95%; margin: 20px auto; }
+
+        .cards { display: flex; gap: 2%; margin-top: 15px; }
+        .card { flex: 1; border: 1px solid gray; padding: 10px; border-radius: 6px; }
+
+        .footer { background-color: #212121; color: white; padding: 15px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>ABC College</h1>
+        <img src="logo.png" width="60" alt="ABC College logo">
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="courses.html">Courses</a></li>
+        </ul>
+    </nav>
+
+    <main class="wrapper">
+        <p>Welcome to ABC College.</p>
+        <div class="cards">
+            <div class="card"><h3>CSE</h3>Computer Science</div>
+            <div class="card"><h3>IT</h3>Information Technology</div>
+            <div class="card"><h3>ECE</h3>Electronics</div>
+        </div>
+    </main>
+
+    <footer class="footer">&copy; 2026 ABC College</footer>
+
+</body>
+</html>
