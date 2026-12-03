@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Pseudo-elements</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            margin: 25px;
+            background-color: #fffde7;
+            line-height: 1.6;
+        }
+
+        /* ::after - decorative underline below heading */
+        h1::after {
+            content: "";
+            display: block;
+            width: 120px;
+            height: 4px;
+            margin-top: 6px;
+            background-color: #f57f17;
+        }
+
+        /* ::before - functional icon before list items */
+        ul.features { list-style: none; padding-left: 0; }
+        ul.features li::before {
+            content: "\2714";            /* check mark */
+            color: green;
+            margin-right: 10px;
+        }
+
+
+
+
+        /* ::before and ::after - quotation marks */
+        blockquote {
+            font-style: italic;
+            border-left: 4px solid #f57f17;
+            padding-left: 15px;
+        }
+        blockquote::before { content: "\201C"; font-size: 28px; color: #f57f17; }
+        blockquote::after  { content: "\201D"; font-size: 28px; color: #f57f17; }
+
+        /* ::after - badge using attr() */
+        .new::after {
+            content: "NEW";
+            background-color: crimson;
+            color: white;
+            font-size: 11px;
+            padding: 2px 6px;
+            margin-left: 8px;
+            border-radius: 3px;
+            vertical-align: middle;
+        }
+
+        /* ::after - show link address when printed / inline */
+        a[href]::after {
+            content: " (" attr(href) ")";
+            font-size: 13px;
+            color: gray;
+        }
+
+        /* ::first-letter - drop cap */
+        .article::first-letter {
+            font-size: 52px;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+            color: #f57f17;
+            font-weight: bold;
+        }
+
+        /* ::first-line */
+        .article::first-line {
+            font-variant: small-caps;
+            font-weight: bold;
+
+
+
+        }
+
+        /* ::selection and ::placeholder */
+        ::selection { background-color: #ffeb3b; color: black; }
+        input::placeholder { color: #9e9e9e; font-style: italic; }
+        input { padding: 7px; width: 260px; }
+
+        /* ::marker */
+        ol li::marker { color: #1565c0; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>Pseudo-elements Demo</h1>
+
+    <h3>Features (::before)</h3>
+    <ul class="features">
+        <li>Responsive layout</li>
+        <li>Clean and simple design</li>
+        <li class="new">Dark mode support</li>
+    </ul>
+
+    <h3>Quote (::before and ::after)</h3>
+    <blockquote>The best way to learn web development is to build web pages.</blockquote>
+
+    <h3>Link text (::after with attr())</h3>
+    <p><a href="https://www.github.com">Visit GitHub</a></p>
+
+    <h3>Article (::first-letter and ::first-line)</h3>
+    <p class="article">
+        Web technologies form the foundation of modern applications. HTML gives structure to the
+        page, CSS controls its presentation and Bootstrap helps in building responsive layouts quickly
+        for every screen size.
+    </p>
+
+    <h3>Placeholder and Marker</h3>
+    <input type="text" placeholder="Type your name here">
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bootstrap</li> 
+ </ol>
+
+</body>
+</html>
