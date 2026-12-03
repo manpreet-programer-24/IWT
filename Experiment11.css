@@ -1,0 +1,20 @@
+style.css:
+body {
+    background-color: #f0f8ff;
+    margin: 20px;
+    font-family: Georgia, serif;
+    color: rgb(40, 40, 40);
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.external {
+    color: #8b0000;
+    font-style: italic;
+    text-align: justify;
+    width: 80vw;
+    text-indent: 30px;
+}
