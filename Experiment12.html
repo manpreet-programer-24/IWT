@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile - CSS Selectors</title>
+    <style>
+        /* Inheritance: inherited by all child elements */
+        body {
+            font-family: Verdana, sans-serif;
+            color: #333333;
+            background-color: #fafafa;
+        }
+
+        /* Element selector */
+        h1 {
+            color: #1a237e;
+        }
+
+        /* Grouping selector */
+        h2, h3 {
+            color: #004d40;
+            border-bottom: 1px solid #004d40;
+        }
+
+        /* Class selector */
+        .profile {
+            width: 420px;
+            padding: 15px;
+            border: 2px solid #1a237e;
+            background-color: white;
+        }
+
+
+
+
+        /* ID selector */
+        #student-name {
+            color: crimson;
+            font-size: 26px;
+        }
+
+        /* Combined selector: element + class */
+        p.intro {
+            font-style: italic;
+            color: gray;
+        }
+
+        /* Descendant selector */
+        .profile li {
+            margin: 4px 0;
+        }
+
+        /* Child selector */
+        ul > li:first-child {
+            font-weight: bold;
+        }
+
+        /* Attribute selectors */
+        a[target="_blank"] {
+            color: green;
+            text-decoration: none;
+        }
+        input[type="text"] {
+            border: 2px solid #1a237e;
+            padding: 4px;
+        }
+
+        /* Specificity: ID (100) > class (10) > element (1) */
+        p { color: blue; }
+        .highlight { color: orange; }
+        #final { color: red; }
+    </style>
+</head>
+<body>
+
+    <h1>Student Profile</h1>
+
+
+
+
+    <div class="profile">
+        <h2 id="student-name">Manpreet Singh</h2>
+        <p class="intro">First year B.E. (CSE) student at Chitkara University.</p>
+
+        <h3>Details</h3>
+        <ul>
+            <li>Roll No: 2610990000</li>
+            <li>Semester: 1st</li>
+            <li>Branch: Computer Science and Engineering</li>
+        </ul>
+
+        <h3>Specificity Test</h3>
+        <p id="final" class="highlight">Colour of this text is decided by the ID selector (red).</p>
+        <p class="highlight">This text uses the class selector (orange).</p>
+        <p>This text uses the element selector (blue).</p>
+
+        <h3>Links and Input</h3>
+        <a href="https://www.github.com" target="_blank">My GitHub Profile</a>
+        <br><br>
+        <input type="text" placeholder="Enter your hobby">
+    </div>
+
+</body>
+</html>
