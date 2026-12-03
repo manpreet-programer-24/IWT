@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ABC College Annual Fest 2026 - events and gallery">
+    <title>College Annual Fest 2026</title>
+
+    <!-- Optimization: preload the hero image and use a minified CSS file -->
+    <link rel="preload" as="image" href="images/hero-800.jpg">
+    <link rel="stylesheet" href="Experiment21.css">
+</head>
+<body>
+
+    <header>
+        <h1>Annual Fest 2026</h1>
+        <p>Music, technology and sports - all in one place</p>
+    </header>
+
+    <main>
+        <!-- Optimization: responsive images with srcset and sizes, width/height to avoid layout shift -->
+        <img class="hero"
+             src="images/hero-800.jpg"
+             srcset="images/hero-400.jpg 400w, images/hero-800.jpg 800w, images/hero-1200.jpg 1200w"
+             sizes="(max-width: 600px) 100vw, 800px"
+
+
+
+             width="800" height="450"
+             alt="Students on the main stage during the fest">
+
+        <section>
+            <h2>Event Gallery</h2>
+            <div class="gallery">
+                <!-- Optimization: lazy loading for images below the fold -->
+                <img src="images/gallery-1.jpg" width="400" height="225" loading="lazy" alt="Coding competition">
+                <img src="images/gallery-2.jpg" width="400" height="225" loading="lazy" alt="Music night">
+                <img src="images/gallery-3.jpg" width="400" height="225" loading="lazy" alt="Football match">
+            </div>
+        </section>
+
+        <section>
+            <h2>Event Video</h2>
+            <!-- Optimization: preload="none" and poster image so the video is not downloaded until played -->
+            <video controls preload="none" poster="images/hero-400.jpg" width="400">
+                <source src="media/fest.webm" type="video/webm">
+                <source src="media/fest.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>
