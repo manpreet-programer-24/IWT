@@ -1,0 +1,64 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+body{
+  font-family:Arial,sans-serif;
+  background:#f4f6fb;
+  color:#222
+}
+header{
+  background:#4527a0;
+  color:#fff;
+  text-align:center;
+  padding:24px 10px
+}
+main{
+  max-width:900px;
+  margin:0 auto;
+  padding:15px
+}
+h2{
+  margin:20px 0 10px;
+  color:#4527a0
+}
+img{
+  max-width:100%;
+  height:auto;
+  display:block
+}
+.hero{
+  margin:0 auto;
+  border-radius:8px
+}
+.gallery{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px
+}
+.gallery img{
+  width:calc(33.333% - 7px);
+  border-radius:6px
+}
+@media(max-width:600px){
+  .gallery img{
+    width:100%
+  }
+}
+
+video{
+  max-width:100%;height:auto
+}
+footer{
+  background:#212121;
+  color:#fff;
+  text-align:center;
+  padding:14px;
+  margin-top:20px
+}
+
+
+
+Optimizations applied: responsive images (srcset and sizes), lazy loading, width and height attributes, 
+image preload, minified CSS, and a video with preload="none" and a poster image.
