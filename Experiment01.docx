@@ -1,0 +1,32 @@
+                                            Experiment No. 1.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Explanation:
+1. Client–Server Architecture: Client–server architecture is a network model in which work is divided between two 
+      parties. The client (a web browser such as Chrome, Edge or Firefox) requests a resource and displays the 
+      result to the user. The server is a computer running web server software; it stores the website files (HTML,
+      CSS, images) and data, processes each incoming request and sends back a response. The two communicate over
+      the Internet using the HTTP/HTTPS protocol. The client always starts the communication, and the server only
+      replies, as shown in the diagram.
+        
+2. HTTP Request: When a URL is entered in the browser, the domain name is resolved to an IP address (DNS), a
+        connection is opened with the server (TCP, plus TLS for HTTPS) and the browser sends an HTTP request. A 
+        request consists of a request line (method such as GET or POST, the path of the resource and the HTTP 
+        version), request headers (Host, User-Agent, Accept, Cookie, etc.) and an optional body, for example form
+        data sent with POST.
+        
+3. HTTP Response: The server answers with a status line (for example HTTP/1.1 200 OK), response headers
+        (Content-Type, Content-Length, Date, Server, etc.) and the body, which is normally the HTML document. 
+        The browser reads the HTML and sends further requests for the CSS, JavaScript and image files it refers to,
+        and then renders the page. Common status codes are 200 (OK), 301/302 (redirect), 304 (Not Modified),
+        404 (Not Found) and 500 (Internal Server Error).
+4. Observing requests using Browser Developer Tools: (i) Open any webpage in Google Chrome. (ii) Press F12 
+        (or Ctrl+Shift+I) to open Developer Tools and select the Network tab. (iii) Reload the page with F5 so that
+        all requests are recorded. (iv) Each row in the list shows the file name, status, type, size and time taken.
+        (v) Click the first (document) request and open the Headers tab to see the Request URL, Request Method,
+        Status Code, Request Headers and Response Headers. (vi) The Preview and Response tabs show the HTML sent by
+         the server, and the Timing tab shows the time spent waiting for the server and downloading the content.
+
+           
+Conclusion: The experiment shows that every webpage is delivered through a request–response cycle between a client
+           and a server, and that the Network tab of the browser Developer Tools can be used to inspect the methods,
+           status codes, headers and loading time of each HTTP request and response.
