@@ -1,0 +1,17 @@
+Experiment No. 10
+Aim: To improve a college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation and appropriate accessibility features.
+
+Learning Outcome:
+- Understand the importance of web accessibility.
+- Learn to make webpages usable by different users.
+- Use meaningful labels and alternative text.
+- Improve keyboard navigation and accessibility.
+Concepts Used:
+- Semantic HTML5
+- Accessibility
+- ARIA Attributes
+- Alternative Text (alt)
+- Form Labels
+- Keyboard Navigation
+- Accessible Form Controls
+Expected Output: An accessible student portal with semantic sections, properly labelled form fields, accessible navigation and improved usability.
