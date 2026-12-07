@@ -1,0 +1,18 @@
+Experiment No. 17
+Aim: To develop a webpage using CSS pseudo-elements such as ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Learning Outcome:
+- Understand the purpose of CSS pseudo-elements.
+- Learn to insert additional content using CSS.
+- Apply decorative styling without changing HTML.
+- Customize text, lists and other webpage elements.
+Concepts Used:
+- CSS Pseudo-elements
+- ::before and ::after
+- ::first-letter and ::first-line
+- ::selection
+- ::placeholder
+- ::marker
+- CSS content Property
+- attr() Function
+Expected Output: A webpage displaying decorative heading lines, check marks before list items, quotation marks, NEW badges and specially formatted article text using pseudo-elements
