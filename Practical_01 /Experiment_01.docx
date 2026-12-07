@@ -1,0 +1,15 @@
+Experiment No. 1
+Aim: To explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Learning Outcome:
+- Understand how clients and servers communicate.
+- Learn how HTTP requests and responses work.
+- Identify HTTP methods, status codes and headers using Developer Tools.
+Concepts Used:
+- Client–Server Architecture
+- HTTP and HTTPS
+- DNS
+- HTTP Request and Response
+- Browser Developer Tools (Network Tab)
+Expected Output: A client-server architecture diagram showing communication between a browser and server, along with
+              HTTP request and response details displayed in the browser's Network tab.
