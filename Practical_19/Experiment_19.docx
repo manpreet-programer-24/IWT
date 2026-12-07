@@ -1,0 +1,18 @@
+Experiment No. 19
+Aim: To build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards and grid components.
+
+Learning Outcome:
+- Learn to create responsive navigation bars.
+- Understand Bootstrap cards and grid layouts.
+- Design forms using Bootstrap components.
+- Apply predefined buttons and styling classes.
+Concepts Used:
+- Bootstrap Navbar
+- Responsive Navigation
+- Bootstrap Grid System
+- Bootstrap Cards
+- Forms and Form Controls
+- Buttons
+- Containers and Columns
+- Bootstrap JavaScript
+Expected Output: A responsive student portal displaying a navigation bar, welcome dashboard, course cards and a feedback form with submit and reset buttons.
