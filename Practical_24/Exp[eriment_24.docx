@@ -1,0 +1,24 @@
+Experiment No. 24
+Aim: To develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing,
+          optimization and deployment techniques as a mini project.
+
+Learning Outcome:
+- Understand how to integrate HTML5, CSS3 and Bootstrap.
+- Learn to develop a complete responsive website.
+- Create navigation menus, cards, tables and forms.
+- Apply testing and optimization techniques.
+- Deploy a complete website using GitHub Pages.
+Concepts Used:
+- HTML5
+- CSS3
+- Bootstrap 5
+- Bootstrap Navbar and Grid System
+- Bootstrap Cards and Tables
+- HTML5 Form Validation
+- CSS Variables and Pseudo-elements
+- Responsive Design
+- Lazy Loading
+- Git and GitHub Pages
+- Website Testing and Optimization
+Expected Output: A complete responsive college website displaying a navigation bar, hero section, course cards,
+              upcoming events, campus gallery and admission enquiry form, successfully deployed using GitHub Pages.
