@@ -1,0 +1,16 @@
+Experiment No. 3
+Aim: To build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside
+         and footer.
+
+Learning Outcome:
+- Understand the importance of semantic HTML.
+- Learn to organize webpage content into meaningful sections.
+- Create structured navigation and content areas.
+Concepts Used:
+- Semantic HTML5 Elements
+- <header>, <nav>, <main>
+- <section>, <article>, <aside>
+- <footer>
+- Internal Navigation Links
+Expected Output: A structured CSE department webpage containing department information, navigation links, courses, 
+                  announcements and contact details.
