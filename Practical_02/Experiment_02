@@ -1,0 +1,14 @@
+Experiment No. 2
+Aim: To create a basic HTML5 personal profile webpage demonstrating document structure, headings, paragraphs, text formatting, comments and hyperlinks.
+
+Learning Outcome:
+- Understand the basic structure of an HTML5 document.
+- Learn to create headings and paragraphs.
+- Apply text formatting and insert hyperlinks.
+Concepts Used:
+- HTML5 Document Structure
+- Heading and Paragraph Tags
+- <strong>, <b>, <u>, <br>
+- HTML Comments
+- Anchor Tag (<a>)
+Expected Output: A personal profile webpage displaying personal information, education, career goals and useful links such as Google and GitHub.
