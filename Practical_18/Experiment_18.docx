@@ -1,0 +1,17 @@
+Experiment No. 18
+Aim: To develop a webpage layout using the Bootstrap Grid System and Utility Classes.
+
+Learning Outcome:
+- Understand the Bootstrap framework.
+- Learn how the 12-column grid system works.
+- Create responsive rows and columns.
+- Apply utility classes for spacing, colors, alignment and layout.
+Concepts Used:
+- Bootstrap 5
+- Bootstrap Grid System
+- Containers and Rows
+- Columns (col-12, col-md-4, col-md-8, col-6)
+- Utility Classes
+- Flex Utilities
+- Spacing and Background Classes
+Expected Output: A college webpage displaying three equal columns, a sidebar and main content layout, flex utility examples and two half-width columns with a header and footer.
