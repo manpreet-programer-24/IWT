@@ -1,0 +1,17 @@
+Experiment No. 11
+Aim: To create and style a webpage using inline, internal and external CSS, demonstrating selectors, colors, units, typography and basic text styling.
+
+Learning Outcome:
+- Understand the three methods of applying CSS.
+- Learn to use CSS selectors.
+- Apply colors, fonts and text styling.
+- Understand different CSS measurement units.
+Concepts Used:
+- Inline CSS
+- Internal CSS
+- External CSS
+- CSS Selectors
+- Colors (RGB, HEX and HSL)
+- CSS Units (px, em, rem, %, vw)
+- Typography and Text Properties
+Expected Output: A styled webpage displaying different headings and paragraphs with various colors, fonts, backgrounds, text alignments and CSS styling methods
