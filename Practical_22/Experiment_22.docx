@@ -1,0 +1,18 @@
+Experiment No. 22
+Aim: To deploy a tested and optimized static website on GitHub Pages by creating and configuring a repository and uploading the required website files.
+
+Learning Outcome:
+- Understand GitHub repository creation.
+- Learn to upload and manage website files.
+- Understand basic Git commands.
+- Learn to configure GitHub Pages.
+- Deploy a static website online.
+Concepts Used:
+- Git and GitHub
+- Git Repository
+- Git Commands (git init, git add, git commit, git push)
+- GitHub Pages
+- Repository Configuration
+- Static Website Deployment
+- HTML and CSS
+Expected Output: A personal portfolio website successfully deployed on GitHub Pages and accessible through its public website URL.
