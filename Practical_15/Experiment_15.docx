@@ -1,0 +1,17 @@
+Experiment No. 15
+Aim: To create a responsive webpage using viewport units, relative units, breakpoints and media queries for mobile phones, tablets and desktops.
+
+Learning Outcome:
+- Understand responsive web design.
+- Learn to use relative and viewport units.
+- Understand breakpoints and media queries.
+- Adjust webpage layouts for different screen sizes.
+Concepts Used:
+- Responsive Web Design
+- Viewport Units (vw, vh)
+- Relative Units (em, rem, %)
+- CSS Media Queries
+- Breakpoints
+- CSS Flexbox
+- CSS Grid
+Expected Output: A responsive news portal displaying news articles and trending topics, with its layout automatically adjusting to desktop, tablet and mobile screen sizes.
