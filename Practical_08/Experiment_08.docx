@@ -1,0 +1,16 @@
+Experiment No. 8
+Aim: To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+Learning Outcome:
+- Understand the purpose of HTML meta tags.
+- Learn to add a favicon and webpage title.
+- Organize content using semantic elements.
+- Understand basic search engine optimization practices.
+Concepts Used:
+- Meta Tags
+- Viewport and Charset
+- Favicon (<link rel="icon">)
+- Title Tag
+- Semantic HTML5 Elements
+- Basic SEO
+Expected Output: An online college course webpage displaying college information, available courses, navigation links and contact details, with a configured page title and favicon.
