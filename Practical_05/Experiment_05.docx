@@ -1,0 +1,18 @@
+Experiment No. 5
+Aim: To create a college event webpage incorporating images, audio and video using appropriate HTML5 elements and 
+          attributes.
+
+Learning Outcome:
+- Learn to insert images into webpages.
+- Understand how multimedia elements are integrated into HTML5.
+- Organize event information using HTML elements.
+- Learn to use media-related attributes.
+Concepts Used:
+- HTML5 Multimedia
+- Image Tag (<img>)
+- Audio Tag (<audio>)
+- Video Tag (<video>)
+- Media Attributes
+- Header, Navigation and Footer
+Expected Output: A college annual fest webpage displaying event information, upcoming activities, event images and 
+                contact details.
