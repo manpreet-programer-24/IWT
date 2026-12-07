@@ -1,0 +1,16 @@
+Experiment No. 7
+Aim: To enhance a student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email and other appropriate attributes.
+
+Learning Outcome:
+- Understand HTML5 form validation.
+- Learn to restrict invalid user input.
+- Apply validation rules to different form fields.
+- Improve the accuracy of collected information.
+Concepts Used:
+- HTML5 Form Validation
+- required
+- pattern
+- min and max
+- minlength and maxlength
+- Email and Number Input Types
+Expected Output: A validated student registration form that displays browser validation messages when required fields are empty or entered data does not meet the specified conditions.
