@@ -1,0 +1,18 @@
+Experiment No. 12
+Aim: To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+Learning Outcome:
+- Understand different types of CSS selectors.
+- Learn how CSS specificity determines styling priority.
+- Understand inheritance in CSS.
+- Apply multiple selectors to webpage elements.
+Concepts Used:
+- Element Selector
+- Class Selector
+- ID Selector
+- Attribute Selector
+- Grouping and Combined Selectors
+- Descendant and Child Combinators
+- CSS Specificity
+- CSS Inheritance
+Expected Output: A styled student profile webpage displaying student details, links and input fields with different styles applied through CSS selectors and specificity rules.
