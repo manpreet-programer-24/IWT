@@ -1,0 +1,22 @@
+Experiment No. 23
+Aim: To perform maintenance of a deployed website by updating webpage content, correcting broken links, validating 
+      HTML and CSS, and verifying accessibility and responsive behaviour across different screen sizes.
+
+Learning Outcome:
+- Understand website maintenance.
+- Learn to update deployed website content.
+- Identify and fix broken links.
+- Validate HTML and CSS code.
+- Verify accessibility and responsive behaviour.
+Concepts Used:
+- Website Maintenance
+- Content Updating
+- Broken Link Correction
+- HTML and CSS Validation
+- Accessibility Testing
+- Skip Navigation Links
+- ARIA Attributes
+- Responsive Design
+- GitHub Updates (git commit, git push)
+Expected Output: An updated and maintained portfolio website with corrected links, new project information, 
+          improved accessibility and responsive navigation
