@@ -1,0 +1,16 @@
+Experiment No. 16
+Aim: To develop a webpage using pseudo-classes and pseudo-elements to apply special styling based on element states and positions.
+
+Learning Outcome:
+- Understand CSS pseudo-classes.
+- Learn to style elements based on user interactions.
+- Apply styles to elements according to their positions.
+- Control the appearance of links, forms and tables.
+Concepts Used:
+- CSS Pseudo-classes
+- :hover, :active, :visited, :link
+- :first-child, :last-child, :nth-child
+- :focus
+- :required, :disabled, :checked
+- :not()
+Expected Output: A webpage demonstrating interactive links, styled subject lists, highlighted table rows and form elements that change appearance according to their states.
