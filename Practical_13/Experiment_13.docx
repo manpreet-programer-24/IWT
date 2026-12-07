@@ -1,0 +1,18 @@
+Experiment No. 13
+Aim: To design a product/service card layout using margins, padding, borders, backgrounds, width, height and the CSS box-sizing property.
+
+Learning Outcome:
+- Understand the CSS Box Model.
+- Learn the difference between margin and padding.
+- Apply borders and backgrounds to elements.
+- Understand the difference between content-box and border-box.
+Concepts Used:
+- CSS Box Model
+- Margin and Padding
+- Border and Background
+- Width and Height
+- Border Radius
+- box-sizing
+- content-box and border-box
+- Inline-block Display
+Expected Output: A product webpage displaying separate cards for laptops, headphones and smartwatches, along with a visual comparison of content-box and border-box.
