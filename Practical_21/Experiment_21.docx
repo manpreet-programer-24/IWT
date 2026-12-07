@@ -1,0 +1,19 @@
+Experiment No. 21
+Aim: To test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues and optimize images, CSS and media resources to improve loading performance.
+
+Learning Outcome:
+- Understand cross-browser compatibility testing.
+- Learn to identify webpage performance issues.
+- Optimize images and media resources.
+- Improve webpage loading speed.
+- Understand responsive image loading techniques.
+Concepts Used:
+- Cross-Browser Testing
+- Responsive Images
+- srcset and sizes
+- Lazy Loading
+- Image Preloading
+- Minified CSS
+- Video Optimization
+- preload and poster Attributes
+Expected Output: An optimized responsive college event webpage displaying images, an event gallery and video, with improved loading performance across different screen sizes.
