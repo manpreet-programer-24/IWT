@@ -1,0 +1,18 @@
+Experiment No. 14
+Aim: To develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+Learning Outcome:
+- Understand the CSS Flexbox layout system.
+- Learn to align and distribute webpage elements.
+- Control the direction and wrapping of flex items.
+- Create flexible and responsive layouts.
+Concepts Used:
+- CSS Flexbox
+- display: flex
+- justify-content
+- align-items
+- flex-direction
+- flex-wrap
+- gap
+- flex-grow, flex-shrink and flex-basis
+Expected Output: A responsive campus cafe menu displaying food items, descriptions, prices and order buttons arranged in flexible cards
