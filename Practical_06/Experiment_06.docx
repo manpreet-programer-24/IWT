@@ -1,0 +1,16 @@
+Experiment No. 6
+Aim: To create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
+
+Learning Outcome:
+- Understand how HTML forms collect user information.
+- Learn to use different types of input fields.
+- Create dropdown menus and text areas.
+- Understand form submission and reset operations.
+Concepts Used:
+- HTML Forms (<form>)
+- Input Types: text, email and password
+- Radio Buttons and Checkboxes
+- Select and Option Tags
+- Textarea
+- Submit and Reset Buttons
+Expected Output: A student registration form containing fields for name, email, password, age, phone number, gender, course and address, along with Register and Clear buttons.
