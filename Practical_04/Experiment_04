@@ -1,0 +1,18 @@
+Experiment No. 4
+Aim: To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks 
+        and navigation links.
+
+Learning Outcome:
+- Learn to display information using different types of lists.
+- Create nested lists for organizing related information.
+- Present course details in tabular form.
+- Create internal and external hyperlinks.
+Concepts Used:
+- Ordered List (<ol>)
+- Unordered List (<ul>)
+- List Item (<li>)
+- Nested Lists
+- HTML Tables (<table>, <tr>, <th>, <td>)
+- Hyperlinks and Internal Navigation
+Expected Output: A course information webpage displaying available courses, important subjects, nested course 
+                    details, a course information table and useful learning resources.
